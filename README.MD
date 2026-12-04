@@ -2,8 +2,6 @@
 
 I dette prosjektet så skulle jeg gjøre en ny installasjon av windows server, og skape ett nettverk som kommuniserer med klient pc, der jeg har ett domene med brukere som er i flere grupper med ulike tilganger.
 
-<!-- Du skal kunne forklare hva SERVER01 skal levere til CLIENT01 og hvilken adresse CLIENT01 skal bruke som DNS. -->
-
 SERVER01 skal opprette et domene, og være en fildeler for client01, og domenekontroller.
 
 Jeg skal melde client01 inn i domenet, og derifra skal client01 ha muligheten til å logge på profiler laget fra server01.
