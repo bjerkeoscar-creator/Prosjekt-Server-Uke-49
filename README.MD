@@ -223,7 +223,11 @@ Jeg logget inn på en konto på domenet:
 
 *Her ser vi samme bruker når han logget ut klokka 13:36*
 ## Sikkerhetskontroll
-Kontroller medlemskap i priviligerte grupper:
+**Kontroller medlemskap i priviligerte grupper:**
+
+![alt text](image-14.png)
+
+*Her ser vi at admin og administrator har medlemskap i den priligerte gruppen Domain Admins*
 
 **Kontroll av unødvendige eller gamle testkontoer:**
 
