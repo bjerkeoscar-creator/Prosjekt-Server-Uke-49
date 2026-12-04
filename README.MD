@@ -352,8 +352,10 @@ Alt i alt så har målet med server blitt fullført som vi ser nedenfor.
 
 ## Server01 har stabil nettverkskonfigurasjon.
 
-Nettverkskonfigurasjonen, er stabil.
-ServerIP er statisk.
+![alt text](nettverkkonfigurasjon.PNG)
+
+*Nettverkskonfigurasjonen, er stabil.
+ServerIP er statisk.*
 
 
 ## AD DS og DNS fungerer.
